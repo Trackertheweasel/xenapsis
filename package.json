@@ -38,7 +38,7 @@
     "@playform/compress": "^0.2.5",
     "@tailwindcss/vite": "^4.1.18",
     "@titaniumnetwork-dev/ultraviolet": "^3.2.10",
-    "@types/node": "^26.6.5",
+    "@types/node": "^26.6.11",
     "esbuild": "^0.28.2",
     "happy-dom": "^21.0.4",
     "localforage": "^1.10.0",
