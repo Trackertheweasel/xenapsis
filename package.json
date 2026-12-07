@@ -35,7 +35,7 @@
     "@mercuryworkshop/bare-mux": "^2.1.9",
     "@mercuryworkshop/libcurl-transport": "^1.5.1",
     "@mercuryworkshop/scramjet": "^1.1.0",
-    "@playform/compress": "^0.2.5",
+    "@playform/compress": "^0.2.6",
     "@tailwindcss/vite": "^4.1.18",
     "@titaniumnetwork-dev/ultraviolet": "^3.2.10",
     "@types/node": "^26.6.5",
